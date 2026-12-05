@@ -76,7 +76,7 @@ const I18N = {
     "contact.title": "Contact",
     "contact.text": "The easiest way to reach me is by university email.",
     "privacy.title": "Privacy",
-    "privacy.text": "This website shows only information I chose to publish. It does not contain my phone number, address, grades or documents. There are no cookies, forms or tracking; your language choice is saved only in your own browser.",
+    "privacy.text": "This website shows only information I chose to publish. It does not contain my phone number, address, grades or documents. There are no cookies, forms, analytics or tracking. Fonts are loaded from Google Fonts, so your browser connects to Google's servers; your language choice is saved only in your own browser.",
     "footer.text": "Built with AI-assisted coding and reviewed by me.",
     "footer.top": "Back to top ↑",
     "nav.theme": "Day / night",
@@ -111,7 +111,8 @@ const I18N = {
     "about.slidesLabel": "Photos of Kamshat. Press to pause or play the slideshow.",
     "stats.books": "books I want to read",
     "stats.ikigai": "ikigai I am looking for",
-    "stats.speak": "languages I speak"
+    "stats.speak": "languages I speak",
+    "hero.srName": " — Kamshat Nagyzkhan"
   },
 
   ru: {
@@ -189,7 +190,7 @@ const I18N = {
     "contact.title": "Контакты",
     "contact.text": "Проще всего связаться со мной по университетской почте.",
     "privacy.title": "Конфиденциальность",
-    "privacy.text": "На сайте только та информация, которую я сама решила опубликовать. Здесь нет моего телефона, адреса, оценок и документов. Нет cookies, форм и отслеживания; выбранный язык сохраняется только в вашем браузере.",
+    "privacy.text": "На сайте только та информация, которую я сама решила опубликовать. Здесь нет моего телефона, адреса, оценок и документов. Нет cookies, форм, аналитики и отслеживания. Шрифты загружаются с Google Fonts, поэтому ваш браузер подключается к серверам Google; выбранный язык сохраняется только в вашем браузере.",
     "footer.text": "Сделано с помощью ИИ-ассистента и проверено мной.",
     "footer.top": "Наверх ↑",
     "nav.theme": "День / ночь",
@@ -224,7 +225,8 @@ const I18N = {
     "about.slidesLabel": "Фотографии Камшат. Нажмите, чтобы остановить или запустить слайд-шоу.",
     "stats.books": "книг, которые хочу прочитать",
     "stats.ikigai": "икигай, который я ищу",
-    "stats.speak": "языка, на которых говорю"
+    "stats.speak": "языка, на которых говорю",
+    "hero.srName": " — Камшат Нагызхан"
   },
 
   kk: {
@@ -302,7 +304,7 @@ const I18N = {
     "contact.title": "Байланыс",
     "contact.text": "Менімен университет поштасы арқылы хабарласу ең оңай.",
     "privacy.title": "Құпиялылық",
-    "privacy.text": "Бұл сайтта тек мен өзім жариялауды шешкен ақпарат бар. Мұнда телефон нөмірім, мекенжайым, бағаларым мен құжаттарым жоқ. Cookie, форма және бақылау жоқ; таңдаған тіліңіз тек өз браузеріңізде сақталады.",
+    "privacy.text": "Бұл сайтта тек мен өзім жариялауды шешкен ақпарат бар. Мұнда телефон нөмірім, мекенжайым, бағаларым мен құжаттарым жоқ. Cookie, форма, аналитика және бақылау жоқ. Қаріптер Google Fonts-тан жүктеледі, сондықтан браузеріңіз Google серверлеріне қосылады; таңдаған тіліңіз тек өз браузеріңізде сақталады.",
     "footer.text": "ЖИ көмекшісінің көмегімен жасалып, өзім тексердім.",
     "footer.top": "Жоғарыға ↑",
     "nav.theme": "Күндіз / түн",
@@ -337,6 +339,7 @@ const I18N = {
     "about.slidesLabel": "Камшаттың суреттері. Слайд-шоуды тоқтату немесе қосу үшін басыңыз.",
     "stats.books": "оқығым келетін кітап",
     "stats.ikigai": "мен іздеген икигай",
-    "stats.speak": "мен сөйлейтін тіл"
+    "stats.speak": "мен сөйлейтін тіл",
+    "hero.srName": " — Камшат Нағызхан"
   }
 };

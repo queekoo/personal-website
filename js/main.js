@@ -51,8 +51,7 @@
     } catch (e) { /* some sandboxed previews forbid this; the page still works */ }
     store(LANG_KEY, currentLang);
     restartTyper();
-    resetIkigai();
-    if (typeof renderPreview === "function" && document.querySelector(".preview-title")) renderPreview();
+    renderPreview();
   }
 
   function checkKeys() { // development aid: missing keys are reported in the console
@@ -140,7 +139,7 @@
     document.querySelectorAll("main section[id]").forEach(function (s) { io.observe(s); });
   }
 
-  /* ---------- scroll: progress bar, back-to-top, cloud parallax ---------- */
+  /* ---------- scroll: progress bar and header background ---------- */
   function setupScroll() {
     var bar = document.querySelector(".progress");
     var header = document.querySelector(".site-header");
@@ -192,25 +191,6 @@
     });
   }
 
-  /* ---------- interactive ikigai ---------- */
-  function resetIkigai() {
-    var detail = document.querySelector(".ik-detail");
-    if (detail) detail.textContent = t("plans.pick");
-    document.querySelectorAll(".circle").forEach(function (c) { c.classList.remove("on"); });
-  }
-  function setupIkigai() {
-    var detail = document.querySelector(".ik-detail");
-    document.querySelectorAll(".circle").forEach(function (c) {
-      function showDetail() {
-        document.querySelectorAll(".circle").forEach(function (o) { o.classList.toggle("on", o === c); });
-        detail.textContent = c.textContent.trim() + ": " + t(c.dataset.detail);
-      }
-      c.addEventListener("click", showDetail);
-      c.addEventListener("mouseenter", showDetail);
-      c.addEventListener("focus", showDetail);
-    });
-  }
-
   /* ---------- photo slideshow in the "about me" polaroid ---------- */
   function setupSlides() {
     var box = document.querySelector(".slides");
@@ -222,7 +202,7 @@
       i = (i + 1) % pics.length;
       pics[i].classList.add("on");
     }
-    function play() { clearInterval(timer); if (!paused) timer = setInterval(next, 300); }
+    function play() { clearInterval(timer); if (!paused) timer = setInterval(next, 350) /* ≤ 3 changes per second (WCAG 2.3.1) */; }
     box.addEventListener("click", function () {
       paused = !paused;
       box.setAttribute("aria-pressed", String(paused));
@@ -239,7 +219,6 @@
     btn.addEventListener("click", function () { applyLanguage(btn.dataset.lang); });
   });
   setupMenu();
-  setupIkigai();
   setupFolders();
   applyLanguage(pickLanguage());
   setupReveal();
